@@ -4,3 +4,4 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] cyclotomic.lean
 - [ ] linear_algebra.lean
+- [ ] matrix.lean
