@@ -3,10 +3,10 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] cyclotomic.lean
-- [ ] linear_algebra.lean
-- [ ] matrix.lean
+- [ ] linear_algebra.lean --PR #10350
+- [ ] matrix.lean --PR #10350
 - [ ] fin.lean
-- [ ] nat.lean
+- [ ] nat.lean --PR #10352
 - [ ] roots_of_unity.lean
 - [ ] totient.lean
 - [x] ~~norm.lean --PR #10226~~
