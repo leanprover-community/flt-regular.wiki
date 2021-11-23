@@ -2,7 +2,7 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] cyclotomic.lean
+- [ ] cyclotomic.lean --PR ~~#10356~~
 - [ ] linear_algebra.lean --PR ~~#10353~~ #10350
 - [ ] matrix.lean --PR #10350
 - [ ] fin.lean
