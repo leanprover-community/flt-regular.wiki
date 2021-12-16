@@ -9,7 +9,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] is_root.lean
 - [ ] totient.lean
 - [ ] discriminant/basic.lean --partially done in ~~PR #10350~~
-- [ ] discriminant/cyclotomic.lean
+- [ ] discriminant/cyclotomic.lean --two lemmas in PR #10849
 - [x] ~~matrix.lean --PR #10350~~
 - [x] ~~linear_algebra.lean --PR #10353 #10350~~
 - [x] ~~adjoin.lean --PR #10427~~
