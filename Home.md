@@ -4,6 +4,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] cyclotomic.lean
 - [ ] matrix.lean --PR #10350
+- [ ] cyclotomic/basic.lean
 - [ ] fin.lean
 - [ ] gcd.lean
 - [ ] is_root.lean
