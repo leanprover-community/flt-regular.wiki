@@ -3,7 +3,6 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] cyclotomic.lean
-- [ ] matrix.lean --PR #10350
 - [ ] cyclotomic/basic.lean
 - [ ] fin.lean
 - [ ] gcd.lean
@@ -11,6 +10,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] totient.lean
 - [ ] discriminant/basic.lean --partially done in ~~PR #10350~~
 - [ ] discriminant/cyclotomic.lean
+- [x] ~~matrix.lean --PR #10350~~
 - [x] ~~linear_algebra.lean --PR #10353 #10350~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~roots_of_unity.lean --PR #10356~~
