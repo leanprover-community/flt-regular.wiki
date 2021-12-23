@@ -7,6 +7,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] fin.lean
 - [ ] gcd.lean
 - [ ] is_root.lean
+- [ ] roots_of_unity.lean --PR #10974
 - [ ] totient.lean --PR #10971
 - [ ] multiplicity.lean --PR #10971
 - [ ] discriminant/basic.lean --partially done in ~~PR #10350~~
