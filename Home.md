@@ -2,7 +2,7 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] cyclotomic.lean --two lemmas in PR #10849
+- [ ] cyclotomic.lean --PR #10849 and PR #11023
 - [ ] cyclotomic/basic.lean --partially done in  PR #10849
 - [ ] fin.lean
 - [ ] gcd.lean
