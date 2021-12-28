@@ -7,10 +7,10 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] fin.lean
 - [ ] gcd.lean
 - [ ] is_root.lean
-- [ ] cycl_poly.lean --partially done in PR #10974 and #11005
-- [ ] roots_of_unity.lean --PR #10974
+- [ ] cycl_poly.lean --partially done in PR ~~#10974~~ and #11005
 - [ ] discriminant/basic.lean --partially done in ~~PR #10350~~
 - [ ] discriminant/cyclotomic.lean
+- [x] ~~roots_of_unity.lean --PR #10974~~
 - [x] ~~multiplicity.lean --PR #10971~~
 - [x] ~~totient.lean --PR #10971~~
 - [x] ~~matrix.lean --PR #10350~~
