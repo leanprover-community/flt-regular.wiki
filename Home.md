@@ -4,7 +4,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] cyclotomic.lean --partially done in PRs ~~#10849, #11023 and #11025~~
 - [ ] cyclotomic/basic.lean --partially done in  ~~PR #10849~~
-- [ ] fin.lean
+- [ ] fin.lean --partially done in PR #11102
 - [ ] gcd.lean
 - [ ] is_root.lean
 - [ ] cycl_poly.lean --partially done in PR ~~#10974~~ and #11005
