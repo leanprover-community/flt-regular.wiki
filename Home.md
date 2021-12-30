@@ -2,13 +2,13 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] cyclotomic.lean --partially done in PRs ~~#10849, #11023 and #11025~~
+- [ ] cyclotomic.lean -- PR ~~#10849, #11023 and #11025~~
 - [ ] cyclotomic/basic.lean --partially done in  ~~PR #10849~~
-- [ ] fin.lean --partially done in PR ~~#11102~~
+- [ ] fin.lean --PR ~~#11102~~ and #11149
 - [ ] gcd.lean
 - [ ] is_root.lean
 - [ ] cycl_poly.lean --partially done in PR ~~#10974 and #11005~~
-- [ ] discriminant/basic.lean --partially done in ~~PR #10350~~
+- [ ] discriminant/basic.lean --PR ~~#10350~~ and #11149
 - [ ] discriminant/cyclotomic.lean
 - [x] ~~roots_of_unity.lean --PR #10974~~
 - [x] ~~multiplicity.lean --PR #10971~~
