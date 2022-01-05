@@ -4,10 +4,10 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] cyclotomic.lean -- PR ~~#10849, #11023 and #11025~~
 - [ ] cyclotomic/basic.lean --partially done in PR ~~#10849~~ and #11264
-- [ ] is_root.lean
 - [ ] ne_zero.lean --partially done in PR #11266
 - [ ] cycl_poly.lean --PR ~~#10974, #11005~~ and #11266
 - [ ] discriminant/cyclotomic.lean
+- [x] ~~is_root.lean~~
 - [x] ~~gcd.lean~~
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
