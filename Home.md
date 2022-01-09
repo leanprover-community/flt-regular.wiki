@@ -3,7 +3,7 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] cyclotomic.lean -- PR ~~#10849, #11023 and #11025~~
-- [ ] cyclotomic/basic.lean --partially done in PR ~~#10849~~ and #11264
+- [ ] cyclotomic/basic.lean --partially done in PR ~~#10849 and #11264~~
 - [ ] ne_zero.lean --partially done in PR #11266
 - [ ] cycl_poly.lean --PR ~~#10974, #11005~~ and #11266
 - [ ] discriminant/cyclotomic.lean
