@@ -8,7 +8,8 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] cycl_poly.lean --PR ~~#10974, #11005~~ and #11266
 - [ ] discriminant/cyclotomic.lean
 - [ ] no_zero_smul_divisors.lean
-- [ ] roots_of_unity.lean.lean
+- [ ] roots_of_unity.lean
+- [ ] discriminant.lean --partially done in PR #11370
 - [x] ~~is_root.lean~~
 - [x] ~~gcd.lean~~
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
