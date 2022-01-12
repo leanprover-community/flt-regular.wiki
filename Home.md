@@ -8,9 +8,12 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] discriminant/cyclotomic.lean
 - [ ] no_zero_smul_divisors.lean --PR #11383
 - [ ] roots_of_unity.lean
+- [ ] intermediate_field.lean --PR #11396
+- [ ] is_integral.lean --PR #11396
 - [ ] ideal_stuff.lean
+- [ ] ring_of_integers.lean
 - [ ] zeta.lean
-- [ ] discriminant.lean --partially done in PR ~~#11370~~
+- [ ] discriminant.lean --PR ~~#11370~~ and #11396
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~is_root.lean~~
 - [x] ~~gcd.lean~~
