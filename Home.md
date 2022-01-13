@@ -10,7 +10,8 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] intermediate_field.lean --PR #11396
 - [ ] is_integral.lean --PR #11396
 - [ ] ne_zero.lean --partially done in PR ~~#11266~~
-- [ ] polynomial.lean --partially done in PR ~~#10224~~
+- [ ] norm.lean --PR ~~#10226~~ and #11420
+- [ ] polynomial.lean --PR ~~#10224~~ and #11420
 - [ ] ring_of_integers.lean
 - [ ] roots_of_unity.lean
 - [ ] zeta.lean
@@ -24,7 +25,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~matrix.lean --PR #10350~~
 - [x] ~~multiplicity.lean --PR #10971~~
 - [x] ~~no_zero_smul_divisors.lean --PR #11383~~
-- [x] ~~norm.lean --PR #10226~~
 - [x] ~~nat.lean --PR #10352~~
 - [x] ~~roots_of_unity.lean --PR #10974 and #10356~~
 - [x] ~~totient.lean --PR #10971~~
