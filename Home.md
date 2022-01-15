@@ -8,7 +8,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] integrally_closed.lean
 - [ ] ring_of_integers.lean
-- [ ] roots_of_unity.lean
+- [ ] roots_of_unity.lean --partially done in PR #11455
 - [ ] zeta.lean
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
