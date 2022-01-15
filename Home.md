@@ -27,4 +27,4 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~norm.lean --PR #10226 and #11420~~
 - [x] ~~polynomial.lean --PR #10224 and #11420~~
 - [x] ~~roots_of_unity.lean --PR #10974 and #10356~~
-- [x] ~~totient.lean --PR #10971~~
+- [x] ~~totient.lean --PR #10971 and #11436~~
