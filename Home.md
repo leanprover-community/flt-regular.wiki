@@ -7,7 +7,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] discriminant/cyclotomic.lean
 - [ ] ideal_stuff.lean
 - [ ] integrally_closed.lean
-- [ ] is_integral.lean --PR #11396
 - [ ] ne_zero.lean --partially done in PR ~~#11266~~
 - [ ] ring_of_integers.lean
 - [ ] roots_of_unity.lean
@@ -19,6 +18,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~fin.lean --PR #11102 and #11149~~
 - [x] ~~gcd.lean~~
 - [x] ~~intermediate_field.lean --PR #11396~~
+- [x] ~~is_integral.lean --PR #11396~~
 - [x] ~~is_root.lean~~
 - [x] ~~linear_algebra.lean --PR #10353 #10350~~
 - [x] ~~matrix.lean --PR #10350~~
