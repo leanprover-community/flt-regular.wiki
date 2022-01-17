@@ -6,6 +6,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] cyclotomic/basic.lean --PR ~~#11383 #10849 and #11264~~ and #11451
 - [ ] discriminant/cyclotomic.lean
 - [ ] ideal_stuff.lean
+- [ ] integral_closure.lean
 - [ ] integrally_closed.lean
 - [ ] norm_integral.lean --PR #11489
 - [ ] ring_of_integers.lean --PR #11474
