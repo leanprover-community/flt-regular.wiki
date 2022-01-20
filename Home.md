@@ -8,7 +8,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean
 - [ ] integrally_closed.lean
-- [ ] norm.lean --partially done in PR ~~#10226~~ and ~~#11420~~
+- [ ] norm.lean --partially done in PR ~~#10226~~, ~~#11420~~ and #11569
 - [ ] roots_of_unity.lean --partially done in PR ~~#11455~~, ~~#11504~~ and #11473
 - [ ] zeta.lean
 - [x] ~~adjoin.lean --PR #10427~~
