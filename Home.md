@@ -5,6 +5,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] cyclotomic.lean -- PR ~~#10849, #11023, #11025~~ and #11473
 - [ ] cyclotomic/basic.lean --PR ~~#11383 #10849 and #11264~~ and #11451
 - [ ] discriminant/cyclotomic.lean
+- [ ] discriminant/eisenstein.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean
 - [ ] integrally_closed.lean
