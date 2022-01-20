@@ -8,7 +8,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean
 - [ ] integrally_closed.lean
-- [ ] norm.lean --partially done in PR ~~#10226~~, ~~#11420~~ and #11569
 - [ ] polynomial.lean --partially done in PR ~~#10224 and ~~#11420~~
 - [ ] roots_of_unity.lean --partially done in PR ~~#11455~~, ~~#11504~~ and #11473
 - [ ] zeta.lean
@@ -26,6 +25,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~multiplicity.lean --PR #10971~~
 - [x] ~~ne_zero.lean --PR #11266 ad #11437~~
 - [x] ~~no_zero_smul_divisors.lean --PR #11383~~
+- [x] ~~norm.lean --PR #10226, #11420 and #11569~~
 - [x] ~~nat.lean --PR #10352~~
 - [x] ~~norm_integral.lean --PR #11489~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
