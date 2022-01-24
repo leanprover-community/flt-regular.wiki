@@ -9,7 +9,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] integral_closure.lean --PR #11577
 - [ ] integrally_closed.lean --partially done in PR #11577
 - [ ] nat.lean --partially done in PR ~~#10352~~
-- [ ] polynomial.lean --partially done in PR ~~#10224 and ~~#11420~~
+- [ ] polynomial.lean --partially done in PR #10224 and ~~#11420~~
 - [ ] roots_of_unity.lean --PR ~~#11455~~, ~~#11504~~ and #11473
 - [ ] zeta.lean
 - [x] ~~adjoin.lean --PR #10427~~
