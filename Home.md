@@ -3,6 +3,7 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] cyclotomic.lean -- PR ~~#10849, #11023, #11025~~ and #11473
+- [ ] degree.lean
 - [ ] discriminant/cyclotomic.lean
 - [ ] disjoint.lean
 - [ ] eisenstein.lean --PR #11697
