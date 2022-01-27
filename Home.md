@@ -11,6 +11,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] integral_closure.lean
 - [ ] integrally_closed.lean
 - [ ] nat.lean --partially done in PR ~~#10352~~
+- [ ] prime.lean
 - [ ] roots_of_unity.lean --PR ~~#11455~~, ~~#11504~~ and #11473
 - [ ] zeta.lean --partially done in PR #11695
 - [x] ~~adjoin.lean --PR #10427~~
