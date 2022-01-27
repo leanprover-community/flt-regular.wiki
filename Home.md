@@ -8,8 +8,8 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] disjoint.lean
 - [ ] eisenstein.lean --PR #11697
 - [ ] ideal_stuff.lean
-- [ ] integral_closure.lean --PR #11577
-- [ ] integrally_closed.lean --partially done in PR #11577
+- [ ] integral_closure.lean
+- [ ] integrally_closed.lean
 - [ ] nat.lean --partially done in PR ~~#10352~~
 - [ ] roots_of_unity.lean --PR ~~#11455~~, ~~#11504~~ and #11473
 - [ ] zeta.lean --partially done in PR #11695
