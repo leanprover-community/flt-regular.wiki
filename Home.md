@@ -11,7 +11,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] nat.lean --partially done in PR ~~#10352~~
 - [ ] prime.lean
 - [ ] roots_of_unity.lean --PR ~~#11455~~, ~~#11504~~ and #11473
-- [ ] zeta.lean --partially done in PR #11695
+- [ ] zeta.lean --partially done in PR ~~#11695~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
