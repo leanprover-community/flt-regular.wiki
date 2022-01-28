@@ -2,7 +2,6 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] cyclotomic.lean -- PR ~~#10849, #11023, #11025~~ and #11473
 - [ ] degree.lean
 - [ ] discriminant/cyclotomic.lean
 - [ ] disjoint.lean
@@ -15,6 +14,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] zeta.lean --partially done in PR #11695
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
+- [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
 - [x] ~~cyclotomic/basic.lean --PR #11383 #10849, #11264 and #11451~~
 - [x] ~~discriminant.lean --PR #11370 and #11396~~
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
