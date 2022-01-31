@@ -32,5 +32,5 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~norm_integral.lean --PR #11489~~
 - [x] ~~polynomial.lean --PR #10224 and #11420~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
-- [x] ~~roots_of_unity.lean --PR #10974 and #10356, #11455~~, #11504 and #11473~~
+- [x] ~~roots_of_unity.lean --PR #10974 and #10356, #11455, #11504 and #11473~~
 - [x] ~~totient.lean --PR #10971 and #11436~~
