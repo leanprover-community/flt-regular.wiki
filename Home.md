@@ -3,14 +3,13 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] degree.lean
-- [ ] discriminant/cyclotomic.lean --partially done in PR #11753
+- [ ] discriminant/cyclotomic.lean --partially done in PR ~~#11753~~
 - [ ] disjoint.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean
 - [ ] integrally_closed.lean
 - [ ] nat.lean --partially done in PR ~~#10352~~
 - [ ] prime.lean
-- [ ] zeta.lean --partially done in PR ~~#11695~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
@@ -34,3 +33,4 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~ring_of_integers.lean --PR #11474~~
 - [x] ~~roots_of_unity.lean --PR #10974 and #10356, #11455, #11504 and #11473~~
 - [x] ~~totient.lean --PR #10971 and #11436~~
+- [x] ~~zeta.lean --PR #11695 and #11753~~
