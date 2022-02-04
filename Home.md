@@ -2,14 +2,14 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] degree.lean
+- [ ] degree.lean --PR #11839
 - [ ] discriminant/cyclotomic.lean --PR ~~#11753~~, #11786 and #11804
 - [ ] disjoint.lean
 - [ ] ideal_stuff.lean
-- [ ] integral_closure.lean
-- [ ] integrally_closed.lean
-- [ ] nat.lean --partially done in PR ~~#10352~~
-- [ ] prime.lean
+- [ ] integral_closure.lean --PR #11839
+- [ ] integrally_closed.lean --partially done in PR #11839
+- [ ] nat.lean --PR ~~#10352~~ and #11839
+- [ ] prime.lean --PR #11839
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
