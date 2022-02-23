@@ -3,7 +3,6 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] degree.lean --PR #11839
-- [ ] discriminant/cyclotomic.lean --PR ~~#11753~~, #11786 and #11804
 - [ ] disjoint.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --PR #11839
@@ -16,6 +15,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~cyclotomic/basic.lean --PR #11383 #10849, #11264 and #11451~~
 - [x] ~~discriminant.lean --PR #11370 and #11396~~
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
+- [x] ~~discriminant/cyclotomic.lean --PR #11753, #11786 and #11804~~
 - [x] ~~eisenstein.lean --PR #11697~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
 - [x] ~~gcd.lean~~
