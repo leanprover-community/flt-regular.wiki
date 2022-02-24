@@ -5,7 +5,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] degree.lean --PR #11839
 - [ ] disjoint.lean
 - [ ] ideal_stuff.lean
-- [ ] integral_closure.lean --PR #11839
+- [ ] integral_closure.lean --partially done in PR #11839
 - [ ] integrally_closed.lean --partially done in PR #11839
 - [ ] nat.lean --PR ~~#10352~~ and #11839
 - [ ] prime.lean --PR #11839
