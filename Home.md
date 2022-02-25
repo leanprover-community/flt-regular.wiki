@@ -9,6 +9,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] integrally_closed.lean --partially done in PR #11839
 - [ ] nat.lean --PR ~~#10352~~ and #11839
 - [ ] prime.lean --PR #11839
+- [ ] zeta_sub_one.lean
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
