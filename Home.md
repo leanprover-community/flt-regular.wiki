@@ -2,6 +2,7 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
+- [ ] cyclotomic.lean -- partially done in PR ~~#10849, #11023, #11025 and #11473~~
 - [ ] degree.lean --PR #11839
 - [ ] disjoint.lean
 - [ ] eisenstein.lean
@@ -10,7 +11,10 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] integrally_closed.lean --partially done in PR #11839
 - [ ] minpoly.lean
 - [ ] nat.lean --PR ~~#10352~~ and #11839
+- [ ] no_zero_smul_divisors.lean --partially done in PR ~~#11383~~
+- [ ] pnat.lean
 - [ ] polynomial.lean --PR ~~#10224 and #11420~~
+- [ ] power_basis.lean
 - [ ] prime.lean --PR #11839
 - [ ] zeta_sub_one.lean
 - [x] ~~adjoin.lean --PR #10427~~
@@ -30,7 +34,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~matrix.lean --PR #10350~~
 - [x] ~~multiplicity.lean --PR #10971~~
 - [x] ~~ne_zero.lean --PR #11266 ad #11437~~
-- [x] ~~no_zero_smul_divisors.lean --PR #11383~~
 - [x] ~~norm.lean --PR #10226, #11420 and #11569~~
 - [x] ~~norm_integral.lean --PR #11489~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
