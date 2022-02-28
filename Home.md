@@ -10,7 +10,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] integrally_closed.lean --partially done in PR ~~#11839~~
 - [ ] minpoly.lean
 - [ ] no_zero_smul_divisors.lean --partially done in PR ~~#11383~~
-- [ ] pnat.lean
 - [ ] polynomial.lean --PR ~~#10224 and #11420~~
 - [ ] power_basis.lean --partially done in PR #12356
 - [ ] zeta_sub_one.lean --partially done in PR #12356
@@ -35,6 +34,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~ne_zero.lean --PR #11266 ad #11437~~
 - [x] ~~norm.lean --PR #10226, #11420 and #11569~~
 - [x] ~~norm_integral.lean --PR #11489~~
+- [x] ~~pnat.lean~~
 - [x] ~~prime.lean --PR #11839~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
 - [x] ~~roots_of_unity.lean --PR #10974 and #10356, #11455, #11504 and #11473~~
