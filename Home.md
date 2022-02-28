@@ -14,9 +14,9 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] no_zero_smul_divisors.lean --partially done in PR ~~#11383~~
 - [ ] pnat.lean
 - [ ] polynomial.lean --PR ~~#10224 and #11420~~
-- [ ] power_basis.lean
+- [ ] power_basis.lean --partially done in PR #12356
 - [ ] prime.lean --PR #11839
-- [ ] zeta_sub_one.lean
+- [ ] zeta_sub_one.lean --partially done in PR #12356
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
