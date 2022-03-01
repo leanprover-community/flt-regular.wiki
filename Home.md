@@ -3,13 +3,13 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] cyclotomic.lean -- partially done in PR ~~#10849, #11023, #11025 and #11473~~
-- [ ] disjoint.lean
+- [ ] disjoint.lean --PR #12371
 - [ ] eisenstein.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --partially done in PR ~~#11839~~
-- [ ] integrally_closed.lean --partially done in PR ~~#11839~~
+- [ ] integrally_closed.lean --PR ~~#11839~~ and #12371
 - [ ] minpoly.lean --PR #12357
-- [ ] no_zero_smul_divisors.lean --partially done in PR ~~#11383~~
+- [ ] no_zero_smul_divisors.lean --PR ~~#11383~~ and #12371
 - [ ] polynomial.lean --partially done in PR ~~#10224 and #11420~~ #12357
 - [ ] power_basis.lean --partially done in PR #12356
 - [ ] zeta_sub_one.lean --partially done in PR #12356
