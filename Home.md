@@ -13,6 +13,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] no_zero_smul_divisors.lean --PR ~~#11383~~ and #12371
 - [ ] polynomial.lean --partially done in PR ~~#10224 and #11420~~ #12357
 - [ ] power_basis.lean --partially done in PR #12356
+- [ ] primitive_root.lean
 - [ ] zeta_sub_one.lean --partially done in PR #12356
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
