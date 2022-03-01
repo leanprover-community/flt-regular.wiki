@@ -8,6 +8,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --partially done in PR ~~#11839~~
 - [ ] integrally_closed.lean --PR ~~#11839~~ and #12371
+- [ ] is_cyclotomic_extension.lean
 - [ ] minpoly.lean --PR #12357
 - [ ] no_zero_smul_divisors.lean --PR ~~#11383~~ and #12371
 - [ ] polynomial.lean --partially done in PR ~~#10224 and #11420~~ #12357
