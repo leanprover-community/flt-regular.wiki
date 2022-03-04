@@ -2,15 +2,15 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] cyclotomic.lean -- partially done in PR ~~#10849, #11023, #11025 and #11473~~
+- [ ] cyclotomic.lean --PR ~~#10849, #11023, #11025, #11473~~ and #12447
 - [ ] eisenstein.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --partially done in PR ~~#11839~~
 - [ ] is_cyclotomic_extension.lean
-- [ ] polynomial.lean --PR ~~#10224, #11420 and #12357~~
+- [ ] polynomial.lean --PR ~~#10224, #11420 #12357~~ and #12447
 - [ ] power_basis.lean --PR ~~#12356~~
 - [ ] primitive_root.lean
-- [ ] zeta_sub_one.lean --PR ~~#12356~~
+- [ ] zeta_sub_one.lean --partially done in PR ~~#12356~~ and #12447
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
