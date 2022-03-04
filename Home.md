@@ -3,18 +3,14 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] cyclotomic.lean -- partially done in PR ~~#10849, #11023, #11025 and #11473~~
-- [ ] disjoint.lean --PR #12371
 - [ ] eisenstein.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --partially done in PR ~~#11839~~
-- [ ] integrally_closed.lean --PR ~~#11839~~ and #12371
 - [ ] is_cyclotomic_extension.lean
-- [ ] minpoly.lean --PR #12357
-- [ ] no_zero_smul_divisors.lean --PR ~~#11383~~ and #12371
-- [ ] polynomial.lean --partially done in PR ~~#10224 and #11420~~ #12357
-- [ ] power_basis.lean --partially done in PR #12356
+- [ ] polynomial.lean --PR ~~#10224, #11420 and #12357~~
+- [ ] power_basis.lean --PR ~~#12356~~
 - [ ] primitive_root.lean
-- [ ] zeta_sub_one.lean --partially done in PR #12356
+- [ ] zeta_sub_one.lean --PR ~~#12356~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
@@ -23,17 +19,21 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~discriminant.lean --PR #11370 and #11396~~
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
 - [x] ~~discriminant/cyclotomic.lean --PR #11753, #11786 and #11804~~
+- [x] ~~disjoint.lean --PR #12371~~
 - [x] ~~eisenstein.lean --PR #11697~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
 - [x] ~~gcd.lean~~
+- [x] ~~integrally_closed.lean --PR #11839~~ and #12371
 - [x] ~~intermediate_field.lean --PR #11396~~
 - [x] ~~is_integral.lean --PR #11396~~
 - [x] ~~is_root.lean~~
 - [x] ~~linear_algebra.lean --PR #10353 #10350~~
 - [x] ~~matrix.lean --PR #10350~~
+- [x] ~~minpoly.lean --PR #12357~~
 - [x] ~~multiplicity.lean --PR #10971~~
 - [x] ~~nat.lean --PR ~~#10352~~ and #11839~~
 - [x] ~~ne_zero.lean --PR #11266 ad #11437~~
+- [x] ~~no_zero_smul_divisors.lean --PR #11383~~ and #12371
 - [x] ~~norm.lean --PR #10226, #11420 and #11569~~
 - [x] ~~norm_integral.lean --PR #11489~~
 - [x] ~~pnat.lean~~
