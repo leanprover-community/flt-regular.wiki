@@ -2,8 +2,6 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] cyclotomic.lean --PR ~~#10849, #11023, #11025, #11473~~ and #12447
-- [ ] eisenstein.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --partially done in PR ~~#11839~~
 - [ ] is_cyclotomic_extension.lean
@@ -13,14 +11,14 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] zeta_sub_one.lean --partially done in PR ~~#12356~~ and #12447
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
-- [x] ~~cyclotomic.lean -- PR #10849, #11023, #11025 and #11473~~
+- [x] ~~cyclotomic.lean --PR #10849, #11023, #11025, #11473 and #12447~~
 - [x] ~~cyclotomic/basic.lean --PR #11383 #10849, #11264 and #11451~~
 - [x] ~~degree.lean --PR #11839~~
 - [x] ~~discriminant.lean --PR #11370 and #11396~~
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
 - [x] ~~discriminant/cyclotomic.lean --PR #11753, #11786 and #11804~~
 - [x] ~~disjoint.lean --PR #12371~~
-- [x] ~~eisenstein.lean --PR #11697~~
+- [x] ~~eisenstein.lean --PR #12447 and #11697~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
 - [x] ~~gcd.lean~~
 - [x] ~~integrally_closed.lean --PR #11839~~ and #12371
