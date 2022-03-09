@@ -5,7 +5,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --partially done in PR ~~#11839~~
 - [ ] is_cyclotomic_extension.lean
-- [ ] polynomial.lean --PR ~~#10224, #11420 #12357~~ and #12447
 - [ ] power_basis.lean --PR ~~#12356~~
 - [ ] primitive_root.lean
 - [ ] zeta_sub_one.lean --partially done in PR ~~#12356~~ and #12447
@@ -34,6 +33,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~no_zero_smul_divisors.lean --PR #11383~~ and #12371
 - [x] ~~norm.lean --PR #10226, #11420 and #11569~~
 - [x] ~~norm_integral.lean --PR #11489~~
+- [x] ~~polynomial.lean --PR #10224, #11420 #12357 and #12447~~
 - [x] ~~pnat.lean~~
 - [x] ~~prime.lean --PR #11839~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
