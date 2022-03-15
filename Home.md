@@ -4,7 +4,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] eisenstein.lean --PR ~~#12447 and #11697~~ and #12707
 - [ ] ideal_stuff.lean
-- [ ] integral_closure.lean --partially done in PR ~~#11839~~
 - [ ] is_cyclotomic_extension.lean
 - [ ] power_basis.lean --PR ~~#12356~~ and #12710
 - [ ] primitive_root.lean
@@ -20,6 +19,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~disjoint.lean --PR #12371~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
 - [x] ~~gcd.lean~~
+- [x] ~~integral_closure.lean --PR #11839~~
 - [x] ~~integrally_closed.lean --PR #11839 and #12371~~
 - [x] ~~intermediate_field.lean --PR #11396~~
 - [x] ~~is_integral.lean --PR #11396~~
