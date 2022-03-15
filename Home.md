@@ -2,7 +2,6 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] geom_sum.lean
 - [ ] ideal_stuff.lean
 - [ ] integral_closure.lean --partially done in PR ~~#11839~~
 - [ ] is_cyclotomic_extension.lean
