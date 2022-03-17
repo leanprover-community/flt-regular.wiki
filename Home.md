@@ -4,7 +4,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] eisenstein.lean --PR ~~#12447 and #11697~~ and #12707
 - [ ] ideal_stuff.lean
-- [ ] is_cyclotomic_extension.lean
+- [ ] is_cyclotomic_extension.lean --PR #12716
 - [ ] power_basis.lean --PR ~~#12356~~ and #12710
 - [ ] primitive_root.lean
 - [ ] zeta_sub_one.lean --partially done in PR ~~#12356, #12447~~ and #12710
