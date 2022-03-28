@@ -2,6 +2,7 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
+- [ ] discr.lean
 - [ ] ideal_stuff.lean
 - [ ] power_basis.lean --PR ~~#12356~~ and #12710
 - [ ] primitive_root.lean
