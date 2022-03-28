@@ -2,7 +2,6 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] eisenstein.lean --PR ~~#12447 and #11697~~ and #12707
 - [ ] ideal_stuff.lean
 - [ ] power_basis.lean --PR ~~#12356~~ and #12710
 - [ ] primitive_root.lean
@@ -16,6 +15,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
 - [x] ~~discriminant/cyclotomic.lean --PR #11753, #11786 and #11804~~
 - [x] ~~disjoint.lean --PR #12371~~
+- [x] ~~eisenstein.lean --PR #12447 and #11697 and #12707~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
 - [x] ~~gcd.lean~~
 - [x] ~~integral_closure.lean --PR #11839~~
