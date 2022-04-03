@@ -5,7 +5,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] discr.lean
 - [ ] ideal_stuff.lean
 - [ ] power_basis.lean --PR ~~#12356~~ and #12710
-- [ ] primitive_root.lean
+- [ ] primitive_root.lean --PR #13152
 - [ ] zeta_sub_one.lean --partially done in PR ~~#12356, #12447~~ and #12710
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
