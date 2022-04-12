@@ -4,7 +4,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] discr.lean
 - [ ] ideal_stuff.lean
-- [ ] primitive_root.lean --PR #13152
 - [ ] zeta_sub_one.lean --partially done in PR ~~#12356, #12447 and #12710~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
@@ -37,6 +36,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~power_basis.lean --PR #12356 and #12710~~
 - [x] ~~pnat.lean~~
 - [x] ~~prime.lean --PR #11839~~
+- [x] ~~primitive_root.lean --PR #13152~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
 - [x] ~~roots_of_unity.lean --PR #10974 and #10356, #11455, #11504 and #11473~~
 - [x] ~~totient.lean --PR #10971 and #11436~~
