@@ -2,7 +2,6 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] discr.lean
 - [ ] ideal_stuff.lean
 - [ ] zeta_sub_one.lean --partially done in PR ~~#12356, #12447 and #12710~~
 - [x] ~~adjoin.lean --PR #10427~~
@@ -10,6 +9,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~cyclotomic.lean --PR #10849, #11023, #11025, #11473 and #12447~~
 - [x] ~~cyclotomic/basic.lean --PR #11383 #10849, #11264 and #11451~~
 - [x] ~~degree.lean --PR #11839~~
+- [x] ~~discr.lean --PR #13465~~
 - [x] ~~discriminant.lean --PR #11370 and #11396~~
 - [x] ~~discriminant/basic.lean --PR #10350 and #11149~~
 - [x] ~~discriminant/cyclotomic.lean --PR #11753, #11786 and #11804~~
