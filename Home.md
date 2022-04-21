@@ -3,7 +3,7 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] ideal_stuff.lean
-- [ ] zeta_sub_one.lean --partially done in PR ~~#12356, #12447 and #12710~~
+- [ ] zeta_sub_one.lean --partially done in PR ~~#12356, #12447 #12710~~ and #13585
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean --PR #10849, #11023, #11025, #11473 and #12447~~
