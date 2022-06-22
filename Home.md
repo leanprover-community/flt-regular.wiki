@@ -2,6 +2,7 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
+- [ ] adjoin_root.lean
 - [ ] exists_eq_pow_of_mul_eq_pow.lean
 - [ ] ideal_stuff.lean
 - [ ] number_field_embeddings.lean --partially done in PR ~~#14749~~
