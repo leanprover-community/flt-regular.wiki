@@ -8,7 +8,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] is_integral.lean --PR ~~#11396~~
 - [ ] minpoly.lean --PR ~~#12357~~ and #14979
 - [ ] number_field_embeddings.lean --partially done in PR ~~#14749~~
-- [ ] totient_stuff.lean --PR ~~#14828~~ and #14842
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean --PR #10849, #11023, #11025, #11473 and #12447~~
@@ -43,6 +42,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~rat.lean --PR #13585~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
 - [x] ~~roots_of_unity.lean --PR #10974 and #10356, #11455, #11504 and #11473~~
+- [x] ~~totient_stuff.lean --PR #14828~~ and #14842
 - [x] ~~totient.lean --PR #10971 and #11436~~
 - [x] ~~zeta.lean --PR #11695 and #11753~~
 - [x] ~~zeta_sub_one.lean --partially done in PR ~~#12356, #12447 #12710~~ and #13585~~
