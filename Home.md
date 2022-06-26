@@ -6,7 +6,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] exists_eq_pow_of_mul_eq_pow.lean
 - [ ] ideal_stuff.lean
 - [ ] is_integral.lean --PR ~~#11396~~
-- [ ] minpoly.lean --PR ~~#12357~~
+- [ ] minpoly.lean --PR ~~#12357~~ and #14979
 - [ ] number_field_embeddings.lean --partially done in PR ~~#14749~~
 - [ ] totient_stuff.lean --PR ~~#14828~~ and #14842
 - [x] ~~adjoin.lean --PR #10427~~
