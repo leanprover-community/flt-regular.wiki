@@ -6,7 +6,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] exists_eq_pow_of_mul_eq_pow.lean
 - [ ] ideal_stuff.lean
 - [ ] is_integral.lean --PR ~~#11396~~
-- [ ] minpoly.lean --PR ~~#12357~~ and #14979
 - [ ] number_field_embeddings.lean --partially done in PR ~~#14749~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
@@ -28,6 +27,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~is_root.lean~~
 - [x] ~~linear_algebra.lean --PR #10353 #10350~~
 - [x] ~~matrix.lean --PR #10350~~
+- [x] ~~minpoly.lean --PR #12357 and #14979~~
 - [x] ~~multiplicity.lean --PR #10971~~
 - [x] ~~nat.lean --PR ~~#10352~~ and #11839~~
 - [x] ~~ne_zero.lean --PR #11266 ad #11437~~
