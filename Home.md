@@ -2,12 +2,12 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] adjoin_root.lean --PR #14981
 - [ ] exists_eq_pow_of_mul_eq_pow.lean
 - [ ] ideal_stuff.lean
 - [ ] is_integral.lean --PR ~~#11396~~
 - [ ] number_field_embeddings.lean --partially done in PR ~~#14749~~
 - [x] ~~adjoin.lean --PR #10427~~
+- [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean --PR #10849, #11023, #11025, #11473 and #12447~~
 - [x] ~~cyclotomic/basic.lean --PR #11383 #10849, #11264 and #11451~~
