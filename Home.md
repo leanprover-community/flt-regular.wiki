@@ -6,6 +6,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] is_integral.lean --PR ~~#11396~~
 - [ ] number_field_embeddings.lean --partially done in PR ~~#14749~~
+- [ ] z_basis.lean --PR #15570
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
