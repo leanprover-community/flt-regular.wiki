@@ -7,7 +7,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] is_cyclotomic_extension.lean ~~--PR #12716~~
 - [ ] is_integral.lean --PR ~~#11396~~ and #16754
-- [ ] number_field_embeddings.lean --partially done in PR ~~#14749~~
 - [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473~~ and #16754
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
@@ -36,6 +35,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~no_zero_smul_divisors.lean --PR #11383~~ and #12371
 - [x] ~~norm.lean --PR #10226, #11420 and #11569~~
 - [x] ~~norm_integral.lean --PR #11489~~
+- [x] ~~number_field_embeddings.lean --partially done in PR ~~#14749~~
 - [x] ~~polynomial.lean --PR #10224, #11420 #12357 and #12447~~
 - [x] ~~power_basis.lean --PR #12356 and #12710~~
 - [x] ~~pnat.lean~~
