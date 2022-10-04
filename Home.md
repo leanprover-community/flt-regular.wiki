@@ -8,7 +8,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] ideal_stuff.lean
 - [ ] is_cyclotomic_extension.lean --PR ~~#12716~~ and #16757
 - [ ] is_integral.lean --PR ~~#11396~~ and #16754
-- [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473~~ and #16755
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
@@ -43,6 +42,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~primitive_root.lean --PR #13152~~
 - [x] ~~rat.lean --PR #13585~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
+- [x] ~~roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 and #16755~~
 - [x] ~~totient_stuff.lean --PR #14828~~ and #14842
 - [x] ~~totient.lean --PR #10971 and #11436~~
 - [x] ~~z_basis.lean --PR #15570~~
