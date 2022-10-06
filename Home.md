@@ -4,7 +4,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] basis.lean
 - [ ] exists_eq_pow_of_mul_eq_pow.lean
-- [ ] gcd.lean
+- [ ] gcd.lean --PR #16838
 - [ ] ideal_stuff.lean
 - [ ] is_cyclotomic_extension.lean --PR ~~#12716~~ and #16757
 - [ ] is_integral.lean --PR ~~#11396~~ and #16754
