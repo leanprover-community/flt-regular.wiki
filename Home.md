@@ -6,7 +6,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] exists_eq_pow_of_mul_eq_pow.lean
 - [ ] gcd.lean --PR #16838
 - [ ] ideal_stuff.lean
-- [ ] is_cyclotomic_extension.lean --PR ~~#12716~~ and #16757
 - [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 and #16755~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
@@ -24,6 +23,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~integral_closure.lean --PR #11839~~
 - [x] ~~integrally_closed.lean --PR #11839 and #12371~~
 - [x] ~~intermediate_field.lean --PR #11396~~
+- [x] ~~is_cyclotomic_extension.lean --PR #12716 and #16757~~
 - [x] ~~is_integral.lean --PR #11396 and #16754~~
 - [x] ~~is_root.lean~~
 - [x] ~~linear_algebra.lean --PR #10353 #10350~~
