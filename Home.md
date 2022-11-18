@@ -5,7 +5,9 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] basis.lean
 - [ ] exists_eq_pow_of_mul_eq_pow.lean
 - [ ] ideal_stuff.lean
+- [ ] prime_extras.lean
 - [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 and #16755~~
+- [ ] zmod.lean
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
