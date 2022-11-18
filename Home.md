@@ -2,8 +2,8 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] basis.lean
-- [ ] exists_eq_pow_of_mul_eq_pow.lean
+- [ ] basis.lean --PR #17606
+- [ ] exists_eq_pow_of_mul_eq_pow.lean --PR #17440 is a first step to state this uniformly
 - [ ] ideal_stuff.lean
 - [ ] prime_extras.lean --PR #17605
 - [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 and #16755~~
