@@ -2,13 +2,12 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] basis.lean --PR #17606
 - [ ] exists_eq_pow_of_mul_eq_pow.lean --PR #17440 is a first step to state this uniformly
 - [ ] ideal_stuff.lean
-- [ ] prime_extras.lean --PR #17605
 - [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 and #16755~~
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
+- [x] ~~basis.lean --PR #17606~~
 - [x] ~~cycl_poly.lean --PR #10974, #11005 and #11266~~
 - [x] ~~cyclotomic.lean --PR #10849, #11023, #11025, #11473 and #12447~~
 - [x] ~~cyclotomic/basic.lean --PR #11383 #10849, #11264 and #11451~~
@@ -41,6 +40,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~power_basis.lean --PR #12356 and #12710~~
 - [x] ~~pnat.lean~~
 - [x] ~~prime.lean --PR #11839~~
+- [x] ~~prime_extras.lean --PR #17605~~
 - [x] ~~primitive_root.lean --PR #13152~~
 - [x] ~~rat.lean --PR #13585~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
