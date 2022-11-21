@@ -5,7 +5,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [ ] exists_eq_pow_of_mul_eq_pow.lean --PR #17440 is a first step to state this uniformly
 - [ ] finset.lean --PR #17671
 - [ ] ideal_stuff.lean
-- [ ] logic.lean
+- [ ] logic.lean --PR #17673
 - [ ] norm.lean --PR #17672
 - [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 #16755~~ and #17671
 - [ ] semiring.lean --PR #17671
