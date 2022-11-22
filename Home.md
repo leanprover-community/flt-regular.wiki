@@ -2,6 +2,7 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
+- [ ] char_p.lean
 - [ ] exists_eq_pow_of_mul_eq_pow.lean --PR #17440 is a first step to state this uniformly
 - [ ] finset.lean --PR #17671
 - [ ] ideal_stuff.lean
