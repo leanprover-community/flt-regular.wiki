@@ -3,10 +3,9 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] char_p.lean
-- [ ] exists_eq_pow_of_mul_eq_pow.lean --PR #17440 is a first step to state this uniformly
+- [ ] exists_eq_pow_of_mul_eq_pow.lean --PR ~~#17440~~
 - [ ] finset.lean --PR #17671
 - [ ] ideal_stuff.lean
-- [ ] logic.lean --PR #17673
 - [ ] norm.lean --PR #17672
 - [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 #16755~~ and #17671
 - [ ] semiring.lean --PR #17671
@@ -32,6 +31,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~is_integral.lean --PR #11396 and #16754~~
 - [x] ~~is_root.lean~~
 - [x] ~~linear_algebra.lean --PR #10353 #10350~~
+- [x] ~~logic.lean --PR #17673~~
 - [x] ~~matrix.lean --PR #10350~~
 - [x] ~~minpoly.lean --PR #12357 and #14979~~
 - [x] ~~multiplicity.lean --PR #10971~~
