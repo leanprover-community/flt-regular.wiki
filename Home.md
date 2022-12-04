@@ -4,11 +4,8 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] char_p.lean
 - [ ] exists_eq_pow_of_mul_eq_pow.lean --PR ~~#17440~~ and #17716
-- [ ] finset.lean --PR #17671
 - [ ] ideal_stuff.lean
 - [ ] norm.lean --PR #17672
-- [ ] roots_of_unity.lean --PR ~~#10974 and #10356, #11455, #11504, #11473 #16755~~ and #17671
-- [ ] semiring.lean --PR #17671
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~basis.lean --PR #17606~~
@@ -23,6 +20,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~disjoint.lean --PR #12371~~
 - [x] ~~eisenstein.lean --PR #12447 and #11697 and #12707~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
+- [x] ~~finset.lean --PR #17671~~
 - [x] ~~gcd.lean --PR #16838~~
 - [x] ~~integral_closure.lean --PR #11839~~
 - [x] ~~integrally_closed.lean --PR #11839 and #12371~~
@@ -49,6 +47,8 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~primitive_root.lean --PR #13152~~
 - [x] ~~rat.lean --PR #13585~~
 - [x] ~~ring_of_integers.lean --PR #11474~~
+- [x] ~~roots_of_unity.lean --PR #10974 and #10356, #11455, #11504, #11473 #16755~~ and #17671~~
+- [x] ~~semiring.lean --PR #17671~~
 - [x] ~~totient_stuff.lean --PR #14828~~ and #14842
 - [x] ~~totient.lean --PR #10971 and #11436~~
 - [x] ~~z_basis.lean --PR #15570~~
