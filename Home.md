@@ -3,7 +3,7 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] char_p.lean
-- [ ] exists_eq_pow_of_mul_eq_pow.lean --PR ~~#17440~~ and #17716
+- [ ] exists_eq_pow_of_mul_eq_pow.lean --PR ~~#17440 and #17716~~
 - [ ] ideal_stuff.lean
 - [ ] norm.lean --PR #17672
 - [x] ~~adjoin.lean --PR #10427~~
