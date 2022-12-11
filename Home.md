@@ -3,7 +3,6 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] char_p.lean
-- [ ] exists_eq_pow_of_mul_eq_pow.lean --PR ~~#17440, #17716, #17831~~ and #17877
 - [ ] ideal_stuff.lean
 - [ ] norm.lean --PR #17672
 - [x] ~~adjoin.lean --PR #10427~~
@@ -19,6 +18,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~discriminant/cyclotomic.lean --PR #11753, #11786 and #11804~~
 - [x] ~~disjoint.lean --PR #12371~~
 - [x] ~~eisenstein.lean --PR #12447 and #11697 and #12707~~
+- [x] ~~exists_eq_pow_of_mul_eq_pow.lean --PR #17440, #17716, #17831~~ and #17877~~
 - [x] ~~fin.lean --PR #11102 and #11149~~
 - [x] ~~finset.lean --PR #17671~~
 - [x] ~~gcd.lean --PR #16838~~
