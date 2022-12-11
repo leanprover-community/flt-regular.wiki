@@ -3,7 +3,6 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] char_p.lean
-- [ ] ideal_stuff.lean
 - [ ] norm.lean --PR #17672
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
