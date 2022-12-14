@@ -3,7 +3,6 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] char_p.lean
-- [ ] norm.lean --PR #17672
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~basis.lean --PR #17606~~
@@ -35,7 +34,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~nat.lean --PR ~~#10352~~ and #11839~~
 - [x] ~~ne_zero.lean --PR #11266 ad #11437~~
 - [x] ~~no_zero_smul_divisors.lean --PR #11383~~ and #12371
-- [x] ~~norm.lean --PR #10226, #11420 and #11569~~
+- [x] ~~norm.lean --PR #10226, #11420, #11569 and #17672~~
 - [x] ~~norm_integral.lean --PR #11489~~
 - [x] ~~number_field_embeddings.lean --partially done in PR ~~#14749~~
 - [x] ~~polynomial.lean --PR #10224, #11420 #12357 and #12447~~
