@@ -2,7 +2,7 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] char_p.lean
+- [ ] char_p.lean --PR #11364
 - [ ] homogenization.lean
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
