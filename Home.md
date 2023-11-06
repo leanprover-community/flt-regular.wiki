@@ -3,6 +3,8 @@
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
 - [ ] homogenization.lean
+- [ ] PowerBasis.lean
+- [ ] ZetaSubOnePrime.lean --PR #8228
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~basis.lean --PR #17606~~
