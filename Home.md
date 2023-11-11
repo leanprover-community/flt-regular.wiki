@@ -4,7 +4,6 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 
 - [ ] homogenization.lean
 - [ ] PowerBasis.lean
-- [ ] ZetaSubOnePrime.lean --PR #8228
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~basis.lean --PR #17606~~
@@ -55,3 +54,4 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~z_basis.lean --PR #15570~~
 - [x] ~~zeta.lean --PR #11695 and #11753~~
 - [x] ~~zeta_sub_one.lean --partially done in PR ~~#12356, #12447 #12710~~ and #13585~~
+- [x] ~~ZetaSubOnePrime.lean --PR #8228~~
