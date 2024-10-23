@@ -2,8 +2,6 @@
 
 Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from the repository root.
 
-- [ ] homogenization.lean
-- [ ] PowerBasis.lean
 - [x] ~~adjoin.lean --PR #10427~~
 - [x] ~~adjoin_root.lean --PR #14981~~
 - [x] ~~basis.lean --PR #17606~~
@@ -42,6 +40,7 @@ Check status using `git ls-files | grep ready_for_mathlib | xargs wc -l` from th
 - [x] ~~polynomial.lean --PR #10224, #11420 #12357 and #12447~~
 - [x] ~~power_basis.lean --PR #12356 and #12710~~
 - [x] ~~pnat.lean~~
+- [x] ~~PowerBasis.lean --PR #14422~~
 - [x] ~~prime.lean --PR #11839~~
 - [x] ~~prime_extras.lean --PR #17605~~
 - [x] ~~primitive_root.lean --PR #13152~~
